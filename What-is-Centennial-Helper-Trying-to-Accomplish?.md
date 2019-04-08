@@ -1,4 +1,4 @@
-<strong><em>What is Centennial Helper Trying to Accomplish?</em</strong>
+<strong><em>What is Centennial Helper Trying to Accomplish?</em></strong>
 
 ***
 Centennial helper will assist students and advisors to create requests and answers in reaching students’ goals and it will improve IT efficiency for work-life balance for advisors not to see every students at the office.
